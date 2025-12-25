@@ -1,0 +1,12 @@
+#ifndef ERROR_CODES_H__
+#define ERROR_CODES_H__
+
+#define OK 0
+#define ERR_IO 1
+#define ERR_LINE_BUFFER_TOO_SMALL 2
+#define ERR_PARSE_INT_ERROR 3
+#define ERR_PARSE_DOUBLE_ERROR 4
+#define ERR_RESULT_OUT_OF_RANGE 5
+#define ERR_DIVIDE_BY_ZERO 6
+
+#endif
